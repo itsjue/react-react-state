@@ -1,15 +1,13 @@
 import "./App.css";
+import React from "react";
+import GreetingBox from "./components/GreetingBox";
 
 function App() {
   return (
     <div className="App">
-      <div className="greeting-container">Greeting Message</div>
-      <div className="buttons">
-        <button>สวัสดี!</button>
-        <button>Hi!</button>
-        <button>你好!</button>
+      {/* <div className="greeting-container">Greeting Message</div> */}
+        <GreetingBox />    
       </div>
-    </div>
   );
 }
 
